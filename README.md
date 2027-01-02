@@ -2,7 +2,7 @@
 
 给家里的路由器、NAS 和电脑起一个好记的域名。设备换了 IP，域名也会跟着更新。设置完成后，点蓝色地址就能打开服务。
 
-[下载 HND 安装包](https://github.com/zirenzhou/lanlink/releases/latest/download/lanlink.tar.gz) · [版本记录](https://github.com/zirenzhou/lanlink/releases)
+[下载 HND 安装包](https://github.com/EdwardCyberLab/lanlink/releases/latest/download/lanlink.tar.gz) · [版本记录](https://github.com/EdwardCyberLab/lanlink/releases)
 
 ![域名与设备对应关系，使用示例数据](screenshots/home.png)
 
@@ -23,6 +23,10 @@
 - 每个完整域名只能绑定一次，最多 48 条。示例图中的设备、域名和地址均为演示数据。
 
 ![按名称、IP 或 MAC 选择设备](screenshots/devices.png)
+
+## 找不到设备
+
+打开页脚的「说明」，或在搜索没有结果时点「查看排查方法」。先确认设备接在主网并已获得主网 IPv4。让设备访问网关或从主网打开它的 IP，保存改动后等一分钟再刷新，按 IP 或 MAC 搜索。仍找不到时，检查华硕「网络地图」的客户端列表、DHCP 租约和地址冲突。更换网卡、切换到无线或更换私有 MAC 地址后，需要重新选择设备。独立子网或下级路由器后的设备可能不会列出。
 
 ## 生效范围
 
